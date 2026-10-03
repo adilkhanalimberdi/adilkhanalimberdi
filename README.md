@@ -1,19 +1,36 @@
-### About Me
+### 👋 About Me
 
-Hi, I'm **Adilkhan**, a **Java Backend Developer**  
-🎓 Third-year Information Systems student at **SDU University**  
-👨‍💻 Currently improving my skills in **Java** and **React**  
-⚙️ Passionate about **backend development**, **APIs**, and **system architecture**  
-🚀 My goal is to become a **Java backend expert** and build robust, scalable systems
+Hi there! I'm **Adilkhan**, a backend-focused Software Engineer based in Kazakhstan, currently studying Information Systems at **SDU University** and working as a Java Lab Intern at **EPAM Systems**. 
+
+I specialize in designing robust server-side logic and clean APIs with **Java & Spring**. Beyond the backend, I actively build full-stack web applications using **React and TypeScript**, bridging the gap between solid data architectures and responsive user interfaces.
 
 ---
+
 ### Tech Stack
-<img height="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />    <img height="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />   <img height="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />    <img height="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" />    <img height="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" />
-    <img height="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" />    <img height="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" />    <img height="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" />    <img height="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/hibernate/hibernate-original.svg" />    <img height="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />    <img height="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />    <img height="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />    <img height="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />    <img height="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" />    <img height="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" />    <img height="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />    <img height="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" />    
+<p align="center">
+  <img height="50" src="https://raw.githubusercontent.com/adilkhanalimberdi/devicon/master/icons/java/java-original.svg" alt="Java" />
+  <img height="50" src="https://raw.githubusercontent.com/adilkhanalimberdi/devicon/master/icons/spring/spring-original.svg" alt="Spring" />
+  <img height="50" src="https://raw.githubusercontent.com/adilkhanalimberdi/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" />
+  <img height="50" src="https://raw.githubusercontent.com/adilkhanalimberdi/devicon/master/icons/hibernate/hibernate-original.svg" alt="Hibernate" />
+  <img height="50" src="https://raw.githubusercontent.com/adilkhanalimberdi/devicon/master/icons/docker/docker-original.svg" alt="Docker" />
+  <img height="50" src="https://raw.githubusercontent.com/adilkhanalimberdi/devicon/master/icons/python/python-original.svg" alt="Python" />
+  <img height="50" src="https://raw.githubusercontent.com/adilkhanalimberdi/devicon/master/icons/swagger/swagger-original.svg" alt="Swagger" />
+  <img height="50" src="https://raw.githubusercontent.com/adilkhanalimberdi/devicon/master/icons/postman/postman-original.svg" alt="Postman" />
+  <img height="50" src="https://raw.githubusercontent.com/adilkhanalimberdi/devicon/master/icons/github/github-white-original.svg" alt="GitHub" />
+  <img height="50" src="https://raw.githubusercontent.com/adilkhanalimberdi/devicon/master/icons/react/react-original.svg" alt="React" />
+  <img height="50" src="https://raw.githubusercontent.com/adilkhanalimberdi/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" />
+  <img height="50" src="https://raw.githubusercontent.com/adilkhanalimberdi/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="TailwindCSS" />
+</p>
 
 ---
 
 ### Contact Me
-- Email: <a href="mailto:adilkhankerimshe@gmail.com">adilkhankerimshe@gmail.com</a><br/>
-- Telegram: <a href="https://t.me/adilkhanalimberdi">t.me/adilkhanalimberdi</a><br/>
+<!-- - Email: <a href="mailto:adilkhankerimshe@gmail.com">adilkhankerimshe@gmail.com</a><br/> -->
+<!-- - Telegram: <a href="https://t.me/adilkhanalimberdi">t.me/adilkhanalimberdi</a><br/> -->
 <!-- - linkedIn: <a href="https://www.linkedin.com/in/adilkhan-kerimshe">linkedin.com/in/adilkhan-kerimshe</a> -->
+
+<p align="center">
+    <b>Email:</b> <a href="mailto:adilkhankerimshe@gmail.com">adilkhankerimshe@gmail.com</a> &nbsp;&bull;&nbsp; 
+    <b>Telegram:</b> <a href="https://t.me/adilkhanalimberdi">@adilkhanalimberdi</a> &nbsp;&bull;&nbsp; 
+    <b>LinkedIn:</b> <a href="https://www.linkedin.com/in/adilkhan-kerimshe">adilkhan-kerimshe</a>
+</p>
