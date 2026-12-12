@@ -10,11 +10,9 @@ I specialize in designing robust server-side logic and clean APIs with **Java & 
 <p align="center">
   <img height="50" src="https://raw.githubusercontent.com/adilkhanalimberdi/devicon/master/icons/java/java-original.svg" alt="Java" />
   <img height="50" src="https://raw.githubusercontent.com/adilkhanalimberdi/devicon/master/icons/spring/spring-original.svg" alt="Spring" />
+  <img height="50" src="https://raw.githubusercontent.com/adilkhanalimberdi/devicon/master/icons/junit/junit-original.svg" alt="JUnit" />
   <img height="50" src="https://raw.githubusercontent.com/adilkhanalimberdi/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" />
   <img height="50" src="https://raw.githubusercontent.com/adilkhanalimberdi/devicon/master/icons/redis/redis-original.svg" alt="Redis" />
-  <img height="50" src="https://raw.githubusercontent.com/adilkhanalimberdi/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" />
-  <img height="50" src="https://raw.githubusercontent.com/adilkhanalimberdi/devicon/master/icons/hibernate/hibernate-original.svg" alt="Hibernate" />
-  <img height="50" src="https://raw.githubusercontent.com/adilkhanalimberdi/devicon/master/icons/junit/junit-original.svg" alt="JUnit" />
   <img height="50" src="https://raw.githubusercontent.com/adilkhanalimberdi/devicon/master/icons/docker/docker-original.svg" alt="Docker" />
   <img height="50" src="https://raw.githubusercontent.com/adilkhanalimberdi/devicon/master/icons/python/python-original.svg" alt="Python" />
   <img height="50" src="https://raw.githubusercontent.com/adilkhanalimberdi/devicon/master/icons/swagger/swagger-original.svg" alt="Swagger" />
